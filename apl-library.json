@@ -1,0 +1,20 @@
+{
+  "name": "indifference",
+  "package": "indifference",
+  "version": "1.0.0",
+  "title": "مكتبة indifference — مكتبة indifference للغة APL للغة APL",
+  "description": "مكتبة indifference للغة APL. كلمات عربية للغة APL تلف حزمة indifference.",
+  "entry": "indifference_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "indifference"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "indifference"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-indifference"
+}
