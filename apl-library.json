@@ -3,7 +3,7 @@
  "package": "indifference",
  "version": "1.0.0",
  "title": "مكتبة indifference للغة APL",
- "description": "مكتبة indifference للغة APL. كلمات عربية للغة APL تلف حزمة indifference.",
+ "description": "تتبّع الفروق بين كائنات بايثون ومقارنتها بأسماء عربية: تمثيل التغيير والتحقق منه.",
  "entry": "indifference_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
